@@ -411,6 +411,9 @@ ninja.data = [{
           section: "News",},{id: "news-graduated-with-a-master-of-international-politics-from-ku-leuven-cum-laude",
           title: 'Graduated with a Master of International Politics from KU Leuven —Cum Laude.',
           description: "",
+          section: "News",},{id: "news-started-a-new-position-as-external-relations-intern-at-the-united-nations-world-food-programme-office-to-the-eu-in-brussels",
+          title: 'Started a new position as External Relations Intern at the United Nations World...',
+          description: "",
           section: "News",},{id: "projects-master-39-s-thesis-1",
           title: 'Master&amp;#39;s thesis 1',
           description: "The Governance Model of Brussels’ Citizen Assembly for Climate",
@@ -421,16 +424,16 @@ ninja.data = [{
           description: "Green Extractivism in Bolivia",
           section: "Projects",handler: () => {
               window.location.href = "/projects/2_master_thesis/";
-            },},{id: "projects-policy-brief-1",
-          title: 'Policy brief 1',
-          description: "",
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_policy_brief/";
-            },},{id: "projects-policy-brief-2",
-          title: 'Policy brief 2',
-          description: "",
+              window.location.href = "/projects/3_project/";
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/4_policy_brief/";
+              window.location.href = "/projects/4_project/";
             },},{id: "projects-assignment",
           title: 'Assignment',
           description: "Mapping the Forest Regime Complex",

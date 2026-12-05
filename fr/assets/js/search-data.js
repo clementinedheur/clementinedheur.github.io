@@ -411,6 +411,9 @@ ninja.data = [{
           section: "Actualités",},{id: "news-diplômée-en-politique-internationale-master-à-la-ku-leuven-mention-cum-laude",
           title: 'Diplômée en Politique Internationale (Master) à la KU Leuven — mention Cum Laude....',
           description: "",
+          section: "Actualités",},{id: "news-stagiaire-en-relations-extérieures-au-programme-alimentaire-mondial-des-nations-unies-bureau-de-liaison-auprès-de-l-union-européenne-à-bruxelles",
+          title: 'Stagiaire en relations extérieures au Programme alimentaire mondial des Nations Unies - Bureau...',
+          description: "",
           section: "Actualités",},{id: "projects-mémoire-1",
           title: 'Mémoire 1',
           description: "Le modèle de gouvernance de l’Assemblée Citoyenne pour le Climat",
@@ -421,16 +424,16 @@ ninja.data = [{
           description: "Extractivisme Vert en Bolivie",
           section: "Projets",handler: () => {
               window.location.href = "/fr/projects/2_master_thesis/";
-            },},{id: "projects-policy-brief-1",
-          title: 'Policy brief 1',
-          description: "",
+            },},{id: "projects-projeto-3-com-um-nome-bem-longo",
+          title: 'projeto 3 com um nome bem longo',
+          description: "um projeto que redireciona pra outro website",
           section: "Projets",handler: () => {
-              window.location.href = "/fr/projects/3_policy_brief/";
-            },},{id: "projects-policy-brief-2",
-          title: 'Policy brief 2',
-          description: "",
+              window.location.href = "/fr/projects/3_project/";
+            },},{id: "projects-projeto-4",
+          title: 'projeto 4',
+          description: "outro sem imagem",
           section: "Projets",handler: () => {
-              window.location.href = "/fr/projects/4_policy_brief/";
+              window.location.href = "/fr/projects/4_project/";
             },},{id: "projects-assignment",
           title: 'Assignment',
           description: "Mapping the Forest Regime Complex",
