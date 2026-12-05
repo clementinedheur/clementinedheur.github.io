@@ -91,7 +91,6 @@ related_publications: false
   }
 </style>
 
-
   <!-- Abbreviations -->
   <div class="abbrev-section">
     <h2>List of Abbreviations</h2>
@@ -137,6 +136,7 @@ related_publications: false
       <div class="col-sm mt-3 mt-md-0">
           {% include figure.liquid loading="eager" path="assets/img/projects/project_5/Forest Regime Complex.png" title="example image" class="img-fluid rounded z-depth-1" %}
       </div>
+
   </div>
 
     <!-- Section 2 -->

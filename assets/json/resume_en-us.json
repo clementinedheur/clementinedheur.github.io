@@ -201,13 +201,7 @@
       "name": "Digital Skills",
       "level": "Proficient",
       "icon": "fa-solid fa-laptop-code",
-      "keywords": [
-        "Microsoft Office",
-        "Canva",
-        "NVivo",
-        "LaTeX",
-        "Generative AI"
-      ]
+      "keywords": ["Microsoft Office", "Canva", "NVivo", "LaTeX", "Generative AI"]
     },
     {
       "name": "Soft Skills",

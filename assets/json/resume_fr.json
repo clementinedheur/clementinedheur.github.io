@@ -200,26 +200,13 @@
       "name": "Aisance informatique",
       "level": "Maitrise",
       "icon": "fa-solid fa-laptop-code",
-      "keywords": [
-        "Microsoft Office",
-        "Canva",
-        "NVivo",
-        "IA générative",
-        "LaTeX"
-      ]
+      "keywords": ["Microsoft Office", "Canva", "NVivo", "IA générative", "LaTeX"]
     },
     {
       "name": "Qualités",
       "level": "Expert",
       "icon": "fa-solid fa-user-group",
-      "keywords": [
-        "Proactive",
-        "Organisée",
-        "Flexible",
-        "Fiable",
-        "Esprit critique et interdisciplinaire",
-        "Esprit d'équipe"
-      ]
+      "keywords": ["Proactive", "Organisée", "Flexible", "Fiable", "Esprit critique et interdisciplinaire", "Esprit d'équipe"]
     }
   ],
   "interests": []
