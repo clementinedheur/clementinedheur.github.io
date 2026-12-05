@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Clémentine Dheur",
-    "label": "Environmental Public Affairs",
+    "label": "Junior Policy Officer | Environmental Sustainability, Development Cooperation & EU Affairs",
     "image": "",
     "email": "clementine.dheur@gmail.com",
     "phone": "+32 493081020",
@@ -21,50 +21,36 @@
       }
     ]
   },
-  "education": [
+  "work": [
     {
-      "institution": "Katholieke Universiteit Leuven, Leuven (Belgium)",
-      "location": "Leuven, Belgium",
-      "url": "https://www.kuleuven.be/",
-      "area": "International Politics (EN)",
-      "studyType": "Master's degree",
-      "startDate": "2024-09-01",
-      "endDate": "2025-07-01",
-      "score": "Distinction",
-      "courses": []
-    },
-    {
-      "institution": "Université Libre de Bruxelles, Brussels (Belgium)",
-      "location": "Brussels, Belgium",
-      "url": "https://www.ulb.be/",
-      "area": "Environmental Sciences and Management (FR)",
-      "studyType": "Master's degree",
-      "startDate": "2022-09-01",
-      "endDate": "2024-09-01",
-      "score": "Distinction",
-      "courses": []
-    },
-    {
-      "institution": "Université Libre de Bruxelles, Brussels (Belgium)",
-      "location": "Brussels, Belgium",
-      "url": "https://www.ulb.be/",
-      "area": "Political Science (FR, EN, NL)",
-      "studyType": "Bachelor's degree",
-      "startDate": "2019-09-01",
-      "endDate": "2022-09-01",
-      "score": "Distinction",
-      "courses": []
-    },
-    {
-      "institution": "Gulden Sporen College, Kortrijk (Belgium)",
-      "location": "Kortrijk, Belgium",
+      "position": "External Relations Intern",
+      "name": "United Nations World Food Programme",
       "url": "",
-      "area": "Human Sciences (NL)",
-      "studyType": "Secondary school",
-      "startDate": "2016-09-01",
-      "endDate": "2018-06-01",
-      "score": "",
-      "courses": []
+      "location": "Brussels, Belgium",
+      "startDate": "2026-05-01",
+      "endDate": "2027-01-01",
+      "summary": "External Relations Intern at the United Nations World Food Programme (WFP) Liaison Office to the European Union in Brussels.",
+      "highlights": [
+        "Monitor EU institutions across humanitarian aid, food security, and development policy to produce analyses and identify opportunities for engagement.",
+        "Produce regular intelligence updates and compile the monthly highlights report to keep WFP teams worldwide informed of EU policy developments.",
+        "Prepare targeted briefing packages, policy-oriented materials, and talking points for senior WFP officials ahead of meetings.",
+        "Coordinate with headquarters, national and regional bureaus, technical units and UN agencies to gather inputs, share updates and align messaging.",
+        "Support logistics, scheduling, and stakeholder outreach for high-level visits by WFP delegations."
+      ]
+    },
+    {
+      "position": "Student employment (Horeca & Retail)",
+      "name": "Various employers (Horeca & Retail)",
+      "url": "",
+      "location": "Various locations",
+      "startDate": "2016-07-01",
+      "endDate": "2024-08-01",
+      "summary": "<b>Roles</b>: Various student jobs in the hospitality (HORECA) and retail sectors.<br><b>Developed skills</b>:",
+      "highlights": [
+        "<b>Resilience and adaptability</b>: ability to manage heavy workloads and prioritise with composure and efficiency.",
+        "<b>Reliability</b>: punctuality, a strong sense of responsibility, trustworthiness and accountability in carrying out assigned tasks.",
+        "<b>Precision</b>: meticulous attention to detail and accuracy."
+      ]
     }
   ],
   "volunteer": [
@@ -124,21 +110,68 @@
       ]
     }
   ],
-  "work": [
+  "education": [
     {
-      "position": "Student employment (Horeca & Retail)",
-      "name": "Various employers (Horeca & Retail)",
+      "institution": "Katholieke Universiteit Leuven, Leuven (Belgium)",
+      "location": "Leuven, Belgium",
+      "url": "https://www.kuleuven.be/",
+      "area": "International Politics (EN)",
+      "studyType": "Master's degree",
+      "startDate": "2024-09-01",
+      "endDate": "2025-07-01",
+      "score": "Distinction",
+      "courses": []
+    },
+    {
+      "institution": "Université Libre de Bruxelles, Brussels (Belgium)",
+      "location": "Brussels, Belgium",
+      "url": "https://www.ulb.be/",
+      "area": "Environmental Sciences and Management (FR)",
+      "studyType": "Master's degree",
+      "startDate": "2022-09-01",
+      "endDate": "2024-09-01",
+      "score": "Distinction",
+      "courses": []
+    },
+    {
+      "institution": "Université Libre de Bruxelles, Brussels (Belgium)",
+      "location": "Brussels, Belgium",
+      "url": "https://www.ulb.be/",
+      "area": "Political Science (FR, EN, NL)",
+      "studyType": "Bachelor's degree",
+      "startDate": "2019-09-01",
+      "endDate": "2022-09-01",
+      "score": "Distinction",
+      "courses": []
+    },
+    {
+      "institution": "Gulden Sporen College, Kortrijk (Belgium)",
+      "location": "Kortrijk, Belgium",
       "url": "",
-      "location": "Various locations",
-      "startDate": "2016-07-01",
-      "endDate": "2024-08-01",
-      "summary": "Various student jobs in Hospitality (Horeca) and Retail sectors",
-      "highlights": [
-        "<b>Customer Service</b>: Welcomed and assisted customers to ensure a smooth and friendly experience.",
-        "<b>Operational & Administrative Support</b>: Managed transactions, handled reservations, restocked inventory, and maintained digital records.",
-        "<b>Teamwork & Responsibility</b>: Coordinated with colleagues and actively contributed to the overall organization and flow of the establishment.",
-        "<b>Adaptability</b>: Handled busy shifts and prioritized tasks under pressure with efficiency."
-      ]
+      "area": "Human Sciences (NL)",
+      "studyType": "Secondary school",
+      "startDate": "2016-09-01",
+      "endDate": "2018-06-01",
+      "score": "",
+      "courses": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "<a href='/projects/2_master_thesis/'>Master's Thesis (International Politics) 🔗</a>",
+      "summary": "Green extractivism in Bolivia: the discursive strategies of the MAS party. A longitudinal analysis of government programs.",
+      "highlights": [],
+      "startDate": "2024",
+      "endDate": "2025",
+      "url": ""
+    },
+    {
+      "name": "<a href='/projects/1_master_thesis/'>Master's Thesis (Environmental Science) 🔗</a>",
+      "summary": "The Influence of Citizen Deliberation on Environmental Policy: An Analysis of the Brussels Citizen Assembly for Climate's Governance Model through the IAD Lens.",
+      "highlights": [],
+      "startDate": "2023-",
+      "endDate": "2024",
+      "url": ""
     }
   ],
   "languages": [
@@ -149,7 +182,7 @@
     },
     {
       "language": "English",
-      "fluency": "Proficiency (C1)",
+      "fluency": "Proficiency (C2)",
       "icon": ""
     },
     {
@@ -189,23 +222,5 @@
       ]
     }
   ],
-  "interests": [],
-  "projects": [
-    {
-      "name": "<a href='/projects/2_master_thesis/'>Master's Thesis (International Politics) 🔗</a>",
-      "summary": "Green extractivism in Bolivia: the discursive strategies of the MAS party. A longitudinal analysis of government programs.",
-      "highlights": [],
-      "startDate": "2024",
-      "endDate": "2025",
-      "url": ""
-    },
-    {
-      "name": "<a href='/projects/1_master_thesis/'>Master's Thesis (Environmental Science) 🔗</a>",
-      "summary": "The Influence of Citizen Deliberation on Environmental Policy: An Analysis of the Brussels Citizen Assembly for Climate's Governance Model through the IAD Lens.",
-      "highlights": [],
-      "startDate": "2023-",
-      "endDate": "2024",
-      "url": ""
-    }
-  ]
+  "interests": []
 }

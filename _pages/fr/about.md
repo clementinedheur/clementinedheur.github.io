@@ -20,9 +20,9 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 ---
 
-Diplômée d’un double master en Politique Internationale (KUL) et en Sciences et Gestion de l’Environnement (ULB), je travaille à l’interface entre développement durable et politiques publiques. Ce parcours interdisciplinaire me permet d’intervenir sur les différentes étapes du cycle politique, depuis les données environnementales brutes jusqu’aux notes diplomatiques, et de naviguer à travers les structures complexes de la gouvernance environnementale. Je me spécialise ainsi dans la traduction de données réglementaires et environnementales en analyses claires et accessibles, adaptées à différents publics.
+Mon parcours dans les affaires internationales se construit autour de trois domaines qui me tiennent à cœur : l’environnement, la coopération au développement et l’aide humanitaire. Dans mes fonctions actuelles au sein du Programme alimentaire mondial (PAM) des Nations Unies, je contribue au suivi des affaires politiques européennes et aux actions de plaidoyer auprès de l’Union européenne. Mon parcours s’appuie sur deux masters, en politique internationale (KU Leuven) et en sciences et gestion de l’environnement (ULB), ainsi que sur des expériences de terrain en Afrique de l’Ouest et en Amérique du Sud.
 
-Langues de travail : Français (C2) \| Anglais (C1) \| Néerlandais (C1) \| Espagnol (B2)
+Langues de travail : Français (C2) \| Anglais (C2) \| Néerlandais (C1) \| Espagnol (B2)
 
 <br>
 <p style="text-align: center;">

@@ -20,9 +20,9 @@ announcements:
   limit: 5 # leave blank to include all the news in the `_news` folder
 ---
 
-With dual master’s degrees in <b>International Politics</b> (KUL) and <b>Environmental Sciences & Management</b> (ULB), I work at the intersection of sustainability and public policy. My interdisciplinary background allows me to navigate the chain of environmental governance and the various stages of the policy lifecycle, from raw environmental data to the final diplomatic brief. In this role, I specialize in translating environmental and regulatory data into clear, accessible insights tailored to diverse audiences and decision-making contexts.
+An international policy professional, I work across three areas I am deeply committed to: environmental sustainability, development cooperation and humanitarian aid. In my current role at the UN World Food Programme (WFP), I monitor EU political developments and legislative files while contributing to WFP’s strategy and advocacy efforts with European institutions. My background combines Master’s degrees in International Politics (KU Leuven) and Environmental Sciences & Management (ULB) with field volunteering in West Africa and South America.
 
-Working languages: French (C2) \| English (C1) \| Dutch (C1) \| Spanish (B2)
+Working languages: French (C2) \| English (C2) \| Dutch (C1) \| Spanish (B2)
 
 <br>
 <p style="text-align: center;">
